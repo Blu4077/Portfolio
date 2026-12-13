@@ -45,12 +45,12 @@ h2 {
     border-radius: var(--standard-radius);
 }
 
-@media (min-width: 1000px) {
+@media only screen and (min-width: 1000px) {
     #projects{
         text-align: center;
         display: grid;
         grid-template-columns: repeat(2,1fr); /*fr = fractional unit*/
-        grid-template-rows: repeat(2, minmax(100px,auto));
+        grid-template-rows: repeat(2, minmax(50px,auto));
         gap: 1em;
     }
 
@@ -59,7 +59,7 @@ h2 {
     }
 }
 
-@media (max-width: 600px){
+@media only screen and (max-width: 600px){
     #projects{
         grid-template-columns: repeat(1, 1fr);
     }
@@ -69,7 +69,7 @@ h2 {
     }
 }
 
-@media (min-width: 1200px){
+@media only screen and (min-width: 1500px){
     #projects{
         grid-template-columns: repeat(3, 1fr);
     }
