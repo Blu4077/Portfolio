@@ -1,6 +1,6 @@
 :root{
-    --primary-bg: #0bc9cd;
-    --secondary-bg: #14fff7;
+    --primary-bg: #08999c;
+    --secondary-bg: #14b3ad;
     --primary-text: #1b3b6f;
     --secondary-text: #21295c;
     --section: #f194b4;
@@ -11,8 +11,8 @@
 .dark-mode {
     --primary-bg: #1b3b6f;
     --secondary-bg: #21295c;
-    --primary-text: #0bc9cd;
-    --secondary-text: #14fff7;
+    --primary-text: #08999c;
+    --secondary-text: #14b3ad;
     --section: #f194b4;
 }
 
@@ -80,6 +80,7 @@ h2 {
 }
 
 #projects h3{
+    display: inline-flex;
     background: FloralWhite;
     padding: 3px;
     border-radius: 5px;
